@@ -1,5 +1,5 @@
 let film1 = "Sekawan Limo";
-let film2 = "Air Mata di Ujung Sajadah";
+let film2 = "Ngeri-ngeri Sedap";
 let film3 = "Home Sweet Loan";
 let film4 = "Nanti Kita Cerita Tentang Hari Ini";
 let film5 = "Keluarga Cemara";
